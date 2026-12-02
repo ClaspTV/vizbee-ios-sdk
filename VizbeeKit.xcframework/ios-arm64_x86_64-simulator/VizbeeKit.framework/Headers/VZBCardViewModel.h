@@ -56,16 +56,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-/// The app the card is about: the one being paired with, installed or
-/// launched on the selected device.
-@interface VZBAppViewModel : NSObject
-
-/// The app's icon on that device, once the hosting controller has resolved
-/// it; nil until then.
-@property (nonatomic, strong, nullable) UIImage *icon;
-
-@end
-
 /**
  * Snapshot of everything a card needs to render.
  * Built by the hosting card controller on every state change and pushed
