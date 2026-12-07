@@ -19,7 +19,7 @@ FOUNDATION_EXPORT VZBCardID const VZBCardIDDeviceStatus;
 FOUNDATION_EXPORT VZBCardID const VZBCardIDAppInstall;
 
 /// Prompt pairing card (confirm the pairing prompt on the TV).
-FOUNDATION_EXPORT VZBCardID const VZBCardIDPairing;
+FOUNDATION_EXPORT VZBCardID const VZBCardIDPromptPairing;
 
 /// Manual app install card (devices whose app store the SDK cannot drive,
 /// e.g. Xbox — the user installs the app themselves).
